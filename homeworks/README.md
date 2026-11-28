@@ -1,0 +1,8 @@
+# Homeworks
+
+One folder per assignment: `hw-03`, `hw-04`, ...
+
+| # | Task | Status |
+|---|------|--------|
+| 03 | Week 3 LeetCode: 344, 125, 242, 217, 26 | done |
+| 04 | Week 4 OpenAI API exercises (01–03) | in progress |

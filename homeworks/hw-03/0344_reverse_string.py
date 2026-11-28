@@ -1,9 +1,8 @@
-cat > week_03/344_reverse_string.py << 'EOF'
 """
 LeetCode 344. Reverse String
 https://leetcode.com/problems/reverse-string/
 
-მიდგომა: Two pointers (in-place)
+მიდგომა: Two pointers — ბოლოებიდან შუისკენ ვცვლით ადგილებს (in-place)
 დრო: O(n) | მეხსიერება: O(1)
 """
 
@@ -27,4 +26,3 @@ if __name__ == "__main__":
     for s, expected in tests:
         Solution().reverseString(s)
         print(s, "✅" if s == expected else "❌")
-EOF
