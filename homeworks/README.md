@@ -9,3 +9,4 @@ One folder per assignment: `hw-03`, `hw-04`, ...
 | 05 | Week 5 Structured Outputs: travel planner, English teacher | done |
 | 09 | Week 9 Embeddings and semantic search | done |
 | 09-rag | Week 9 RAG bot: chunking, prompt, answer with source | done |
+| 09-pharmacy-rag | Week 9 own practice: pharmacy RAG bot with safety rules | in progress |
