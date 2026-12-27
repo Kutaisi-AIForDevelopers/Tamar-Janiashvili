@@ -8,3 +8,4 @@ One folder per assignment: `hw-03`, `hw-04`, ...
 | 04 | Week 4 OpenAI API exercises (01–03) | in progress |
 | 05 | Week 5 Structured Outputs: travel planner, English teacher | done |
 | 09 | Week 9 Embeddings and semantic search | done |
+| 09-rag | Week 9 RAG bot: chunking, prompt, answer with source | done |
